@@ -1,0 +1,30 @@
+{
+  "source_name": "CCPA Advisory Ayurvedic Siddha Unani Drugs 2025",
+  "doc_type": "Advisory",
+  "amendment_count": 0,
+  "total_count": 2,
+  "obligations": [
+    {
+      "obligation_id": "OBL-001",
+      "title": "Label Schedule E(1) Drug Containers with Medical Supervision Warning",
+      "description": "Ensure that containers of medicines for internal use containing substances specified in Schedule E(1) of the Drugs and Cosmetics Rules, 1945 are conspicuously labelled with the words 'Caution: To be taken under medical supervision' in both English and Hindi.",
+      "source_citation": "Rule 161(2), Drugs and Cosmetics Rules, 1945; CCPA Advisory Ayurvedic Siddha Unani Drugs 2025",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Manufacturers and sellers of Ayurvedic, Siddha, and Unani drugs containing Schedule E(1) substances",
+      "penalty": "Not specified in this instrument"
+    },
+    {
+      "obligation_id": "OBL-002",
+      "title": "Prohibit Online Sale of Schedule E(1) Drugs Without Verifying Medical Supervision",
+      "description": "Do not offer for sale Ayurvedic, Siddha, and Unani drugs containing Schedule E(1) substances on e-commerce platforms unless there is a mechanism to verify that the purchaser is under medical supervision, as consumption without such supervision may lead to severe health complications and may attract enforcement action under consumer protection laws.",
+      "source_citation": "CCPA Advisory Ayurvedic Siddha Unani Drugs 2025, Key Provisions",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "E-commerce platforms and e-pharmacy platforms offering Schedule E(1) drugs for sale",
+      "penalty": "Not specified in this instrument"
+    }
+  ]
+}

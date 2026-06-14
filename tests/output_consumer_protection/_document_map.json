@@ -1,0 +1,492 @@
+{
+  "Acts/Consumer_Protection_Act_2019_IndiaCode.json": {
+    "relative_path": "Acts/Consumer_Protection_Act_2019_IndiaCode.json",
+    "doc_class": "base",
+    "actual_doc_type": "Act",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is titled \"THE CONSUMER PROTECTION ACT, 2019\" and is the main Act text, making it the primary source of obligations and the base document for this legislative framework."
+  },
+  "Acts/Consumer_Protection_Act_2019_with_Corrigendum.json": {
+    "relative_path": "Acts/Consumer_Protection_Act_2019_with_Corrigendum.json",
+    "doc_class": "base",
+    "actual_doc_type": "Act",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is the main text of the Consumer Protection Act, 2019, possibly with corrigendum incorporated, and serves as the authoritative source of obligations under this Act."
+  },
+  "Acts/Mediation_Act_2023_Amends_CP_Act.json": {
+    "relative_path": "Acts/Mediation_Act_2023_Amends_CP_Act.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "Consumer_Protection_Act_2019_IndiaCode",
+    "merge_with": "Consumer_Protection_Act_2019_IndiaCode",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The filename and context indicate this is the Mediation Act, 2023, specifically as it amends the Consumer Protection Act, making it an official amendment to an existing base Act; such amendments are authoritative but are not extracted directly, as they are merged into the base Act for obligation extraction."
+  },
+  "Advisories/CCPA_Advisory_Ayurvedic_Siddha_Unani_Drugs_2025.json": {
+    "relative_path": "Advisories/CCPA_Advisory_Ayurvedic_Siddha_Unani_Drugs_2025.json",
+    "doc_class": "base",
+    "actual_doc_type": "Advisory",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is an official advisory issued by the Central Consumer Protection Authority (a statutory government body) to stakeholders regarding the sale of certain drugs, and as an advisory from the regulator, it is an authoritative base document for extracting obligations."
+  },
+  "Advisories/CCPA_Advisory_Dark_Patterns_Self_Audit_2025_Gazette.json": {
+    "relative_path": "Advisories/CCPA_Advisory_Dark_Patterns_Self_Audit_2025_Gazette.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is a Gazette Notification issued by the Ministry of Labour and Employment, and its summary indicates it extends the public utility service status of the iron ore mining industry, which is a declaratory/activation notification and does not itself create new obligations for private parties."
+  },
+  "Amendments/Consumer_Protection_Direct_Selling_Amendment_Rules_2023_Gazette.json": {
+    "relative_path": "Amendments/Consumer_Protection_Direct_Selling_Amendment_Rules_2023_Gazette.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "Although the filename suggests this is an amendment to the Consumer Protection Direct Selling Rules, the document excerpt and summary indicate it is actually a gazette notification regarding land acquisition for a national highway, unrelated to consumer protection or direct selling rules; thus, it is a gazette notification and not relevant for obligation extraction under the Consumer Protection Act."
+  },
+  "Amendments/Consumer_Protection_ECommerce_Amendment_Rules_2021_Analysis.json": {
+    "relative_path": "Amendments/Consumer_Protection_ECommerce_Amendment_Rules_2021_Analysis.json",
+    "doc_class": "third_party_analysis",
+    "actual_doc_type": "Other",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": false,
+    "should_extract": false,
+    "reasoning": "The document is explicitly described as a legal analysis prepared by the law firm Trilegal, is not an official government notification or legal instrument, and is intended for informational purposes only, making it a third-party analysis rather than an authoritative source of obligations."
+  },
+  "Amendments/Legal_Metrology_Packaged_Commodities_Third_Amendment_Rules_2024.json": {
+    "relative_path": "Amendments/Legal_Metrology_Packaged_Commodities_Third_Amendment_Rules_2024.json",
+    "doc_class": "other",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "Despite the filename suggesting this is an amendment to the Legal Metrology (Packaged Commodities) Rules, 2024, the document excerpt and summary indicate it is actually a notification from the Ministry of Finance regarding the auction and re-issue of government securities, which is unrelated to legal metrology or consumer protection obligations; thus, it is misfiled and does not amend any base document in the folder."
+  },
+  "Corrigendums/Consumer_Protection_ECommerce_Rules_2020_Gazette.json": {
+    "relative_path": "Corrigendums/Consumer_Protection_ECommerce_Rules_2020_Gazette.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "Although the filename suggests this document relates to the Consumer Protection E-Commerce Rules, the document excerpt and metadata clearly indicate it is a Gazette Notification under the National Highways Act, 1956, concerning land acquisition for public purposes, and not related to consumer protection or e-commerce obligations; Gazette Notifications of this type do not themselves create regulatory obligations for private parties."
+  },
+  "Guidelines/CCPA_Greenwashing_Guidelines_2024_CyrilShroff.json": {
+    "relative_path": "Guidelines/CCPA_Greenwashing_Guidelines_2024_CyrilShroff.json",
+    "doc_class": "base",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"Guidelines for Prevention and Regulation of Greenwashing or Misleading Environmental Claims,\" is issued by the Central Consumer Protection Authority (a government regulator), and is described as promulgated under the Consumer Protection Act, 2019, making it an official, authoritative set of guidelines that directly imposes obligations on regulated parties; there is no indication that it is an amendment, corrigendum, or third-party analysis."
+  },
+  "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_NLS.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_NLS.json",
+    "doc_class": "base",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"Guidelines for Prevention and Regulation of Dark Patterns, 2023\" and is issued by the Central Consumer Protection Authority under statutory powers, making it an official, standalone set of regulatory guidelines that directly impose obligations on regulated parties; it is not an amendment, corrigendum, or third-party analysis."
+  },
+  "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_Official.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_Official.json",
+    "doc_class": "base",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is an official set of Guidelines issued by the Central Consumer Protection Authority under Section 18 of the Consumer Protection Act, 2019, specifically aimed at regulating dark patterns in digital commerce, and is published in the Gazette, making it an authoritative base document for obligation extraction."
+  },
+  "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_PrimusPartners.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_PrimusPartners.json",
+    "doc_class": "third_party_analysis",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": false,
+    "should_extract": false,
+    "reasoning": "This document is a summary of the draft guidelines prepared by Primus Partners Private Limited, not the official government-issued draft or final guidelines, and is intended for informational purposes as a knowledge partner, not as an authoritative regulatory text."
+  },
+  "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_Trilegal.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Dark_Patterns_2023_Trilegal.json",
+    "doc_class": "third_party_analysis",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": false,
+    "should_extract": false,
+    "reasoning": "The document is authored by the law firm Trilegal and provides analysis and commentary on the official Guidelines for Prevention and Regulation of Dark Patterns, 2023, making it a third-party analysis rather than an authoritative government document."
+  },
+  "Guidelines/CCPA_Guidelines_Greenwashing_2024_ConsumerAffairs.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Greenwashing_2024_ConsumerAffairs.json",
+    "doc_class": "base",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is an official set of Guidelines issued by the Central Consumer Protection Authority under the Consumer Protection Act, 2019, establishing regulatory standards for environmental claims in advertising, making it an authoritative base document for obligation extraction."
+  },
+  "Guidelines/CCPA_Guidelines_Prevention_Misleading_Advertisements_2022.json": {
+    "relative_path": "Guidelines/CCPA_Guidelines_Prevention_Misleading_Advertisements_2022.json",
+    "doc_class": "base",
+    "actual_doc_type": "Guidelines",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is an official set of Guidelines issued by the Central Consumer Protection Authority under the powers conferred by the Consumer Protection Act, 2019, published in the Official Gazette, and is intended to establish regulatory obligations regarding misleading advertisements; it is not an amendment, corrigendum, or third-party analysis."
+  },
+  "Notices/CCPA_Annual_Report_2023_24.json": {
+    "relative_path": "Notices/CCPA_Annual_Report_2023_24.json",
+    "doc_class": "other",
+    "actual_doc_type": "Annual Report",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This document is an official Annual Report submitted by the Department of Consumer Affairs to Parliament, summarizing activities and achievements, and does not itself create or modify legal obligations for regulated parties."
+  },
+  "Notifications/CCPA_Establishment_Notification_2020.json": {
+    "relative_path": "Notifications/CCPA_Establishment_Notification_2020.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This document is an official gazette notification issued by the Government of India, establishing the Central Consumer Protection Authority as a statutory body under the Consumer Protection Act, 2019; it does not itself create new obligations but rather constitutes the authority, which is typical of gazette notifications of this nature."
+  },
+  "Notifications/Consumer_Protection_Act_2019_Commencement_Gazette.json": {
+    "relative_path": "Notifications/Consumer_Protection_Act_2019_Commencement_Gazette.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This document is a Gazette Notification issued by the Government of India that establishes the Central Consumer Protection Authority under the Consumer Protection Act, 2019, and does not itself create new obligations but rather brings a statutory body into effect, which is characteristic of a gazette notification rather than a base, amendment, or rules document."
+  },
+  "Notifications/Consumer_Protection_Act_2019_Provisions_Into_Force_Gazette.json": {
+    "relative_path": "Notifications/Consumer_Protection_Act_2019_Provisions_Into_Force_Gazette.json",
+    "doc_class": "gazette_notification",
+    "actual_doc_type": "Notification",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This document is a commencement notification issued by the Central Government under Section 1(3) of the Consumer Protection Act, 2019, specifying the date on which certain provisions of the Act come into force; such notifications do not themselves create new obligations but merely activate provisions of the Act, and are classified as gazette notifications."
+  },
+  "Notifications/Consumer_Protection_Direct_Selling_Rules_2021_Gazette.json": {
+    "relative_path": "Notifications/Consumer_Protection_Direct_Selling_Rules_2021_Gazette.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "Despite the \"Gazette Notification\" doc_type, the summary and filename indicate this document contains the full text of the Consumer Protection (Direct Selling) Rules, 2021, which are substantive rules issued under the Consumer Protection Act and not merely a notification bringing provisions into force; therefore, it is a base document of type \"Rules\" and obligations should be extracted from it."
+  },
+  "Notifications/Consumer_Protection_ECommerce_Rules_2020.json": {
+    "relative_path": "Notifications/Consumer_Protection_ECommerce_Rules_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "This document is titled \"Consumer Protection (E-Commerce) Rules, 2020\", is issued by the Central Government under the Consumer Protection Act, 2019, and sets out substantive rules applicable to e-commerce entities, making it a primary, authoritative source of obligations (i.e., a base document of type Rules)."
+  },
+  "Notifications/Mediation_Removal_of_Difficulties_Order_2023_SO4506E.json": {
+    "relative_path": "Notifications/Mediation_Removal_of_Difficulties_Order_2023_SO4506E.json",
+    "doc_class": "other",
+    "actual_doc_type": "Other",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This is an official \"Removal of Difficulties Order\" issued by the Central Government under a specific statutory power (Section 54(1) of the Mediation Act, 2023) to clarify and resolve ambiguities in the implementation of the Act; such orders are authoritative but do not themselves constitute base legislation, amendments, or corrigenda, and typically do not create new obligations for private parties."
+  },
+  "Regulations/CCPA_Allocation_Transfer_Regulations.json": {
+    "relative_path": "Regulations/CCPA_Allocation_Transfer_Regulations.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The filename \"CCPA_Allocation_Transfer_Regulations\" and its placement in the \"Regulations\" folder indicate that this is an official set of regulations issued by the Central Consumer Protection Authority (CCPA), and there is no indication that it is an amendment, corrigendum, or third-party analysis; as such, it is a base regulatory document that is authoritative and should be used for obligation extraction."
+  },
+  "Regulations/CCPA_Procedure_Engagement_Expert_Regulations.json": {
+    "relative_path": "Regulations/CCPA_Procedure_Engagement_Expert_Regulations.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CCPA Procedure Engagement Expert Regulations,\" indicating it is a set of official regulations issued by the Central Consumer Protection Authority (CCPA) regarding the procedure for engaging experts, and there is no indication that it is an amendment, corrigendum, or third-party analysis; it is an authoritative government regulation that may impose obligations relevant to regulated parties or procedures."
+  },
+  "Regulations/CCPA_Submission_Inquiry_Investigation_Wing_Regulations.json": {
+    "relative_path": "Regulations/CCPA_Submission_Inquiry_Investigation_Wing_Regulations.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CCPA Submission Inquiry Investigation Wing Regulations,\" indicating it is an official set of regulations issued by the Central Consumer Protection Authority (CCPA) governing procedures for submission and inquiry by the Investigation Wing, and there is no indication that it is an amendment, corrigendum, or third-party analysis; it is an authoritative government regulation that may impose obligations relevant to regulated parties."
+  },
+  "Regulations/CP_Administrative_Control_State_Commissions_Regulations_2020.json": {
+    "relative_path": "Regulations/CP_Administrative_Control_State_Commissions_Regulations_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document title \"CP_Administrative_Control_State_Commissions_Regulations_2020\" and its placement in the Regulations folder indicate that it is an official set of regulations issued under the Consumer Protection Act, 2019, governing the administrative control of State Commissions, making it a base regulatory document that is authoritative and suitable for obligation extraction."
+  },
+  "Regulations/CP_Consumer_Commission_Procedure_Regulations_2020.json": {
+    "relative_path": "Regulations/CP_Consumer_Commission_Procedure_Regulations_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CP Consumer Commission Procedure Regulations 2020,\" indicating it is an official set of regulations (not an amendment or corrigendum) issued under the Consumer Protection Act, 2019, and is likely to contain procedural obligations for consumer commissions, making it a base authoritative document suitable for obligation extraction."
+  },
+  "Regulations/CP_Mediation_Regulations_2020.json": {
+    "relative_path": "Regulations/CP_Mediation_Regulations_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CP_Mediation_Regulations_2020\", indicating it is a set of official regulations (not an amendment or corrigendum) issued under the Consumer Protection Act, 2019, and is likely to contain substantive obligations regarding mediation procedures; it is not an analysis, notification, or administrative/internal rule."
+  },
+  "Rules/CCPA_Form_Annual_Statement_Rules.json": {
+    "relative_path": "Rules/CCPA_Form_Annual_Statement_Rules.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CCPA_Form_Annual_Statement_Rules,\" indicating it is a set of official rules (not an amendment or corrigendum) issued by the Central Consumer Protection Authority (CCPA) regarding the form and requirements for annual statements, which are likely to impose obligations on regulated parties; it is not a notification, advisory, or third-party analysis, and the filename and context do not suggest it is administrative-only."
+  },
+  "Rules/CCPA_Recruitment_Salary_Service_Rules_2024.json": {
+    "relative_path": "Rules/CCPA_Recruitment_Salary_Service_Rules_2024.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is titled \"CCPA Recruitment Salary Service Rules 2024\" and, based on its name and context, it appears to set out administrative rules regarding recruitment, salary, and service conditions for staff of the Central Consumer Protection Authority (CCPA), which are internal/administrative in nature and do not impose obligations on private regulated parties."
+  },
+  "Rules/CP_CDRC_Amendment_Rules_2022.json": {
+    "relative_path": "Rules/CP_CDRC_Amendment_Rules_2022.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020",
+    "merge_with": "CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The filename \"CP_CDRC_Amendment_Rules_2022\" and its placement among other amendment rules in the folder indicate that this is an official amendment to an existing set of rules (likely \"CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020\"), making it an authoritative government amendment document that should be merged with its base rules before extracting obligations."
+  },
+  "Rules/CP_CDRC_Amendment_Rules_2023.json": {
+    "relative_path": "Rules/CP_CDRC_Amendment_Rules_2023.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020",
+    "merge_with": "CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document title \"CP_CDRC_Amendment_Rules_2023\" and filename indicate it is an official amendment to existing rules (likely the \"CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020\" in the same folder), making it an authoritative amendment document that should be merged with its base before extraction."
+  },
+  "Rules/CP_Central_Consumer_Protection_Council_Rules_2020.json": {
+    "relative_path": "Rules/CP_Central_Consumer_Protection_Council_Rules_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CP_Central_Consumer_Protection_Council_Rules_2020\", indicating it is a set of official Rules issued under the Consumer Protection Act, 2019, and there is no indication that it is an amendment, corrigendum, or third-party analysis; as official Rules, it is authoritative and obligations should be extracted from it."
+  },
+  "Rules/CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020.json": {
+    "relative_path": "Rules/CP_Consumer_Disputes_Redressal_Commissions_General_Rules_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document is titled \"CP Consumer Disputes Redressal Commissions General Rules 2020,\" indicating it is a set of official rules issued under the Consumer Protection Act, 2019, and there is no indication that it is an amendment, corrigendum, or third-party analysis; it is an authoritative government document that establishes obligations and procedures for Consumer Disputes Redressal Commissions."
+  },
+  "Rules/CP_ECommerce_Amendment_Rules_2021_Official_Gazette.json": {
+    "relative_path": "Rules/CP_ECommerce_Amendment_Rules_2021_Official_Gazette.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "Consumer_Protection_ECommerce_Rules_2020",
+    "merge_with": "Consumer_Protection_ECommerce_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document title \"CP_ECommerce_Amendment_Rules_2021_Official_Gazette\" and its filename indicate that it is an official government amendment to the existing \"Consumer_Protection_ECommerce_Rules_2020\", which is present in the folder and is the base document being amended; as an amendment, obligations should not be extracted directly from this document but rather after merging with the base rules."
+  },
+  "Rules/CP_Jurisdiction_District_State_National_Commission_Rules_2021.json": {
+    "relative_path": "Rules/CP_Jurisdiction_District_State_National_Commission_Rules_2021.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The filename indicates this is a set of official Rules specifying the jurisdiction of District, State, and National Consumer Commissions under the Consumer Protection Act, 2019, and there is no indication that it is an amendment, corrigendum, or third-party analysis; it is an authoritative government document that creates obligations and procedures."
+  },
+  "Rules/CP_Mediation_Rules_2020.json": {
+    "relative_path": "Rules/CP_Mediation_Rules_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document title \"CP_Mediation_Rules_2020\" and its placement in the \"Rules\" folder indicate that this is an official set of rules (not an amendment or corrigendum) issued under the Consumer Protection Act, 2019, and it is not a third-party analysis or administrative/internal document."
+  },
+  "Rules/CP_Qualification_Amendment_GSR704E_Rule10_TermOfOffice_2022.json": {
+    "relative_path": "Rules/CP_Qualification_Amendment_GSR704E_Rule10_TermOfOffice_2022.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020",
+    "merge_with": "CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The filename and excerpt indicate this is an official amendment (\"Amendment\" and \"GSR704E\") to the \"CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020\" (which is present in the folder), specifically modifying Rule 10 regarding the term of office, making it an authoritative amendment to existing rules."
+  },
+  "Rules/CP_Qualification_Amendment_Rules_2023.json": {
+    "relative_path": "Rules/CP_Qualification_Amendment_Rules_2023.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020",
+    "merge_with": "CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document title \"CP_Qualification_Amendment_Rules_2023\" indicates that it is an official amendment to existing qualification rules under the Consumer Protection Act, and as an amendment, it modifies a base set of rules rather than creating standalone obligations; the base document it amends is likely \"CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020\" based on the folder contents."
+  },
+  "Rules/CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020.json": {
+    "relative_path": "Rules/CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document title \"CP_Qualification_Appointment_SCDRC_DCDRC_Rules_2020\" and its filename indicate that it is an official set of Rules issued under the Consumer Protection Act, 2019, specifying the qualifications and appointment procedures for members of State and District Consumer Disputes Redressal Commissions; it is not an amendment or corrigendum, and is an authoritative government document that creates obligations."
+  },
+  "Rules/CP_Salary_Allowances_Amendment_Rules_2024.json": {
+    "relative_path": "Rules/CP_Salary_Allowances_Amendment_Rules_2024.json",
+    "doc_class": "amendment",
+    "actual_doc_type": "Amendment",
+    "amends": "CP_Salary_Allowances_Conditions_Members_Rules_2020",
+    "merge_with": "CP_Salary_Allowances_Conditions_Members_Rules_2020",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document title \"CP_Salary_Allowances_Amendment_Rules_2024\" and its filename indicate that it is an official amendment to existing rules regarding salary and allowances, specifically modifying the \"CP_Salary_Allowances_Conditions_Members_Rules_2020\" found in the same folder; as an amendment, it is authoritative but obligations should be extracted from the consolidated base document, not directly from this amendment."
+  },
+  "Rules/CP_Salary_Allowances_Conditions_Members_Rules_2020.json": {
+    "relative_path": "Rules/CP_Salary_Allowances_Conditions_Members_Rules_2020.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is titled \"CP_Salary_Allowances_Conditions_Members_Rules_2020\" and is an official set of Rules specifying the salary, allowances, and conditions of service for members (likely of consumer commissions), which are issued under the authority of the Consumer Protection Act, 2019; such Rules are authoritative and may impose obligations on government bodies but generally do not impose obligations on private parties."
+  },
+  "Rules/CP_Search_Seizure_Compounding_Offences_Rules.json": {
+    "relative_path": "Rules/CP_Search_Seizure_Compounding_Offences_Rules.json",
+    "doc_class": "base",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": true,
+    "reasoning": "The document title \"CP_Search_Seizure_Compounding_Offences_Rules\" indicates that it is a set of official Rules under the Consumer Protection Act, 2019, dealing with search, seizure, and compounding of offences, and there is no indication that it is an amendment, corrigendum, or third-party analysis; it is an authoritative government document that creates obligations."
+  },
+  "Rules/NCDRC_Group_A_Recruitment_Rules_2023.json": {
+    "relative_path": "Rules/NCDRC_Group_A_Recruitment_Rules_2023.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is titled \"NCDRC Group A Recruitment Rules 2023\" and, based on its name and context, it sets out recruitment rules for Group A posts in the National Consumer Disputes Redressal Commission (NCDRC), which are internal administrative rules about staff recruitment and do not impose obligations on private regulated parties."
+  },
+  "Rules/NCDRC_Group_B_Recruitment_Rules_2023.json": {
+    "relative_path": "Rules/NCDRC_Group_B_Recruitment_Rules_2023.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is titled \"NCDRC Group B Recruitment Rules 2023\" and, based on its name and context, it sets out recruitment rules for Group B staff of the National Consumer Disputes Redressal Commission (NCDRC), which are administrative/internal rules about staff and do not impose obligations on private regulated parties."
+  },
+  "Rules/NCDRC_Group_C_Recruitment_Rules_2022.json": {
+    "relative_path": "Rules/NCDRC_Group_C_Recruitment_Rules_2022.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document is titled \"NCDRC Group C Recruitment Rules 2022\" and, based on its name and context, it sets out recruitment rules for Group C staff of the National Consumer Disputes Redressal Commission (NCDRC), which are internal administrative rules and do not impose obligations on private regulated parties."
+  },
+  "Rules/NCDRC_Other_Terms_Conditions_Service_Rules_2023.json": {
+    "relative_path": "Rules/NCDRC_Other_Terms_Conditions_Service_Rules_2023.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "The document titled \"NCDRC_Other_Terms_Conditions_Service_Rules_2023\" appears to set out terms and conditions of service for staff or members of the National Consumer Disputes Redressal Commission (NCDRC), which are internal administrative rules and do not impose obligations on private parties; it is an official government document but not a source of regulatory obligations for extraction."
+  },
+  "Rules/NCDRC_Registrar_Recruitment_Rules_2023.json": {
+    "relative_path": "Rules/NCDRC_Registrar_Recruitment_Rules_2023.json",
+    "doc_class": "other",
+    "actual_doc_type": "Rules",
+    "amends": "",
+    "merge_with": "",
+    "is_authoritative": true,
+    "should_extract": false,
+    "reasoning": "This document sets out recruitment rules for the Registrar of the NCDRC, which are administrative/internal rules about staff appointments and do not impose obligations on private regulated parties."
+  }
+}

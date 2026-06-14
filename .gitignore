@@ -1,0 +1,17 @@
+# Environment
+.env
+.venv/
+
+# Generated data — large files, rebuild with build_canonical_view1.py + match_es_to_canonical.py
+canonical_view1.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp

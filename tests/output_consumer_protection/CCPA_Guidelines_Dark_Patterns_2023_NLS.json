@@ -1,0 +1,195 @@
+{
+  "source_name": "CCPA Guidelines Dark Patterns 2023 NLS",
+  "doc_type": "Guidelines",
+  "amendment_count": 0,
+  "total_count": 17,
+  "obligations": [
+    {
+      "obligation_id": "OBL-001",
+      "title": "Refrain from engaging in dark pattern practices on platforms",
+      "description": "Any person, including any platform, advertiser, or seller systematically offering goods or services in India, is prohibited from engaging in any dark pattern practice as defined by the Guidelines, including but not limited to the thirteen types specified in Annexure 1 (false urgency, basket sneaking, confirm shaming, forced action, subscription trap, interface interference, bait and switch, drip pricing, disguised advertisement, nagging, trick question, saas billing, and rogue malwares).",
+      "source_citation": "Section 4 and Section 5, CCPA Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Any person, including platforms, advertisers, and sellers systematically offering goods or services in India",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for the first offence; for every subsequent offence, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-002",
+      "title": "Prohibit Engagement in Any Dark Pattern Practice",
+      "description": "No person, including any platform, advertiser, or seller, shall engage in any dark pattern practice as defined by the Guidelines, including but not limited to the practices specified in Annexure 1.",
+      "source_citation": "Section 4, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-003",
+      "title": "Prohibit Use of False Urgency Dark Pattern",
+      "description": "Do not falsely state or imply a sense of urgency or scarcity to mislead a user into making an immediate purchase.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-004",
+      "title": "Prohibit Basket Sneaking Dark Pattern",
+      "description": "Do not include additional items at the time of checkout without the consent of the user.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-005",
+      "title": "Prohibit Confirm Shaming Dark Pattern",
+      "description": "Do not use phrases, videos, audio, or any other means to create a sense of fear, shame, ridicule, or guilt in the mind of the user to influence their decision.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-006",
+      "title": "Prohibit Forced Action Dark Pattern",
+      "description": "Do not force a user into taking an action that would require the user to buy additional goods or subscribe or sign up for an unrelated service.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-007",
+      "title": "Prohibit Subscription Trap Dark Pattern",
+      "description": "Do not make cancellation of a paid subscription impossible or a complex and lengthy process, or hide the cancellation option from users.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-008",
+      "title": "Prohibit Interface Interference Dark Pattern",
+      "description": "Do not use design elements that manipulate the user interface to highlight certain specific information and obscure other relevant information.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-009",
+      "title": "Prohibit Bait and Switch Dark Pattern",
+      "description": "Do not advertise a particular outcome based on the user's action but deceptively serve an alternative outcome.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-010",
+      "title": "Prohibit Drip Pricing Dark Pattern",
+      "description": "Do not reveal elements of prices surreptitiously within the user experience or fail to reveal them upfront.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-011",
+      "title": "Prohibit Disguised Advertisement Dark Pattern",
+      "description": "Do not pose or mask advertisements as other types of content such as user generated content or news articles.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-012",
+      "title": "Prohibit Nagging Dark Pattern",
+      "description": "Do not disrupt or annoy users by repeated and persistent interactions that constitute a dark pattern practice.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-013",
+      "title": "Prohibit Trick Question Dark Pattern",
+      "description": "Do not use confusing or vague language, including confusing wording, double negatives, or similar tricks, to mislead users.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-014",
+      "title": "Prohibit SaaS Billing Dark Pattern",
+      "description": "Do not exploit positive acquisition loops in the process of generating and collecting payments from consumers on a recurring basis in a software as a service business model.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-015",
+      "title": "Prohibit Rogue Malwares Dark Pattern",
+      "description": "Do not use ransomware or scareware to mislead or trick users into believing there is a virus on their computer.",
+      "source_citation": "Annexure 1, Guidelines for Prevention and Regulation of Dark Patterns, 2023",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms systematically offering goods or services in India, all advertisers, and all sellers",
+      "penalty": "Section 89, Consumer Protection Act, 2019: Imprisonment up to two years and fine up to ten lakh rupees for first offence; for subsequent offences, imprisonment up to five years and fine up to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-016",
+      "title": "Prohibit engagement in dark pattern practices",
+      "description": "No person, including any platform, advertiser, or seller, shall engage in any dark pattern practice as defined by the Guidelines, including but not limited to practices such as false urgency, basket sneaking, confirm shaming, forced action, subscription trap, interface interference, bait and switch, drip pricing, disguised advertisement, nagging, trick question, SaaS billing exploitation, and rogue malwares.",
+      "source_citation": "Clause 4, CCPA Guidelines Dark Patterns 2023 NLS",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms, advertisers, and sellers systematically offering goods or services in India",
+      "penalty": "Imprisonment for a term which may extend to two years and with fine which may extend to ten lakh rupees for the first offence; for every subsequent offence, imprisonment for a term which may extend to five years and with fine which may extend to fifty lakh rupees"
+    },
+    {
+      "obligation_id": "OBL-017",
+      "title": "Avoid practices specified in Annexure 1 as dark patterns",
+      "description": "Any person, including platforms, advertisers, and sellers, must not engage in any practice specified in Annexure 1 of the Guidelines, as such practices are considered dark pattern practices.",
+      "source_citation": "Clause 5, CCPA Guidelines Dark Patterns 2023 NLS",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "All platforms, advertisers, and sellers systematically offering goods or services in India",
+      "penalty": "Imprisonment for a term which may extend to two years and with fine which may extend to ten lakh rupees for the first offence; for every subsequent offence, imprisonment for a term which may extend to five years and with fine which may extend to fifty lakh rupees"
+    }
+  ]
+}

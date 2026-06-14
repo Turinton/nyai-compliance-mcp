@@ -1,0 +1,206 @@
+{
+  "source_name": "CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+  "doc_type": "Guidelines",
+  "amendment_count": 0,
+  "total_count": 18,
+  "obligations": [
+    {
+      "obligation_id": "OBL-001",
+      "title": "Avoid Use of Generic Environmental Terms Without Qualifiers",
+      "description": "Do not use generic environmental terms such as green, eco-friendly, carbon-neutral, natural, organic, sustainable, and similar claims in advertisements or communications unless adequate, accurate, and accessible qualifiers, substantiation, and adequate disclosure are provided.",
+      "source_citation": "Clause 3.1, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-002",
+      "title": "Explain Technical Environmental Terms in Consumer-Friendly Language",
+      "description": "Technical environmental terms such as Environmental Impact Assessment, Greenhouse Gas Emissions, and Ecological Footprint must be explained in language that is easily understood by consumers.",
+      "source_citation": "Clause 3.2, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-003",
+      "title": "Substantiate Environmental Claims with Verifiable Evidence",
+      "description": "All environmental claims must be supported by accessible, verifiable evidence based on independent studies or third-party certifications.",
+      "source_citation": "Clause 3.3, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-004",
+      "title": "Disclose Material Information in Environmental Advertisements",
+      "description": "Material information relevant to environmental claims must be disclosed in advertisements or communications, either directly or through QR codes, URLs, or similar digital media.",
+      "source_citation": "Clause 3.4, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-005",
+      "title": "Avoid Selective Presentation of Research Data",
+      "description": "Do not selectively present data from research to highlight only favorable observations while obscuring unfavorable ones in environmental claims.",
+      "source_citation": "Clause 3.5, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-006",
+      "title": "Specify Scope of Environmental Claims",
+      "description": "Environmental claims must specify whether they refer to goods as a whole or in part, manufacturing processes, packaging, usage, disposal, services as a whole or in part, or service rendering processes.",
+      "source_citation": "Clause 3.6, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-007",
+      "title": "Base Comparative Environmental Claims on Verifiable Data",
+      "description": "Comparative environmental claims must be based on verifiable and relevant data and must disclose exactly what specific aspects are being compared.",
+      "source_citation": "Clause 3.7, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making comparative environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-008",
+      "title": "Support Specific Environmental Claims with Credible Certification or Evidence",
+      "description": "Specific environmental claims such as compostable, degradable, free-of, sustainability claims, non-toxic, 100 percent natural, recyclable, refillable, renewable, plastic-free, plastic-positive, climate-positive, net-zero, and similar claims must be supported by credible certification, reliable scientific evidence, internal verifiable evidence, or certificates from credible authorities.",
+      "source_citation": "Clause 3.8, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making specific environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-009",
+      "title": "Make Aspirational Environmental Claims Only with Actionable Plans",
+      "description": "Aspirational or futuristic environmental claims may only be made when clear and actionable plans have been developed detailing how those objectives will be achieved.",
+      "source_citation": "Clause 3.9, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, manufacturers, service providers making aspirational environmental claims",
+      "penalty": "Subject to provisions of the Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-010",
+      "title": "Substantiate Generic Environmental Claims with Qualifiers and Disclosure",
+      "description": "Do not use generic environmental terms such as green, eco-friendly, carbon-neutral, natural, organic, or sustainable without adequate qualifiers, substantiation, and disclosure.",
+      "source_citation": "Clause 1, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-011",
+      "title": "Explain Technical Environmental Terms in Consumer-Friendly Language",
+      "description": "Ensure that all technical environmental terms used in claims or advertisements are explained in language that is easily understood by consumers.",
+      "source_citation": "Clause 2, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-012",
+      "title": "Support Environmental Claims with Verifiable Evidence",
+      "description": "All environmental claims must be supported by accessible, verifiable evidence based on independent studies or third-party certifications.",
+      "source_citation": "Clause 3, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-013",
+      "title": "Disclose Material Information in Environmental Advertisements",
+      "description": "Disclose all material information relevant to environmental claims in advertisements or through QR codes, URLs, or similar digital media.",
+      "source_citation": "Clause 4, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-014",
+      "title": "Present Research Data on Environmental Claims Fairly",
+      "description": "Do not selectively present research data to highlight only favorable observations while obscuring unfavorable ones in environmental claims.",
+      "source_citation": "Clause 5, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-015",
+      "title": "Specify Scope of Environmental Claims",
+      "description": "Claims must specify whether they refer to goods as a whole or part, manufacturing process, packaging, usage, disposal, service as a whole or part, or service rendering process.",
+      "source_citation": "Clause 6, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-016",
+      "title": "Base Comparative Environmental Claims on Verifiable Data",
+      "description": "Comparative environmental claims must be based on verifiable and relevant data and must disclose the specific aspects being compared.",
+      "source_citation": "Clause 7, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-017",
+      "title": "Substantiate Specific Environmental Claims with Certification or Evidence",
+      "description": "Specific claims such as compostable, degradable, recyclable, or net-zero must be supported by credible certification, reliable scientific evidence, or internal verifiable evidence.",
+      "source_citation": "Clause 8, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "disclosure",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    },
+    {
+      "obligation_id": "OBL-018",
+      "title": "Make Aspirational Environmental Claims Only with Actionable Plans",
+      "description": "Aspirational or futuristic environmental claims may only be made when clear and actionable plans have been developed.",
+      "source_citation": "Clause 9, CCPA Guidelines Greenwashing 2024 ConsumerAffairs",
+      "obligation_type": "prohibition",
+      "frequency": "continuous",
+      "deadline": "Not specified",
+      "responsible_party": "Advertisers, advertising agencies, and service providers making environmental claims",
+      "penalty": "Subject to provisions of Consumer Protection Act, 2019"
+    }
+  ]
+}
